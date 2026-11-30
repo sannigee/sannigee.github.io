@@ -11,8 +11,6 @@ A single-page, dark-themed site built with plain HTML, CSS and JavaScript — no
 - Featured project: **Awaaz** — offline Urdu speech-to-text desktop app (Whisper.net, GGML quantization)
 - Experience across FinTech, Healthcare (EHR/HIMS), Education, HR, CRM and Workforce Management
 
-## Run locally
-Just open index.html in a browser.
-
 ## Contact
-📧 sani.g252@gmail.com
+- 📧 sani.g252@gmail.com
+- 📞 / WhatsApp: +92 315 6760819

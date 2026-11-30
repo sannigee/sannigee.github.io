@@ -243,6 +243,42 @@ section{position:relative}
 footer{border-top:1px solid var(--line);padding:28px 0}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
+
+/* ABOUT extras */
+.facts{list-style:none;margin-top:32px;display:grid;gap:18px;padding-right:12px}
+.facts li{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--text);line-height:1.45}
+.facts li .mono{font-size:10.5px;color:var(--dim)}
+.about-more{color:var(--muted);font-size:17px;line-height:1.75;margin-top:24px;max-width:780px}
+.about-more strong{color:var(--text);font-weight:500}
+.about-cols{grid-template-columns:repeat(2,1fr)!important;gap:28px 40px!important}
+
+/* PROJECT detail */
+.proj-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.proj .role{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.proj h4{font-size:18px!important}
+.proj.wide h4{font-size:22px!important}
+.pts{list-style:none;margin-top:16px;display:grid;gap:9px}
+.pts li{display:grid;grid-template-columns:18px 1fr;gap:4px;font-size:14px;color:#b9b8b3;line-height:1.6}
+.pts li::before{content:"→";color:var(--accent);font-family:var(--mono);font-size:12px;padding-top:2px}
+.chain-label{font-size:10.5px!important;color:var(--dim)!important;margin-top:20px}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px}
+.chain span{font-family:var(--mono);font-size:11.5px;padding:7px 11px;border:1px solid var(--line-2);border-radius:9px;color:var(--text);background:rgba(255,255,255,.025)}
+.chain span.ok{border-color:rgba(212,255,63,.4);color:var(--accent);background:var(--accent-soft)}
+.chain i{font-style:normal;color:var(--accent);font-family:var(--mono);font-size:12px}
+.proj{padding:28px!important}
+
+/* CONTACT cards */
+.contact-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:980px;margin:0 auto;position:relative;text-align:left}
+.c-card{border:1px solid var(--line-2);border-radius:20px;padding:24px;background:rgba(16,18,22,.85);display:flex;flex-direction:column;gap:8px;transition:border-color .3s,transform .3s}
+.c-card:hover{border-color:rgba(212,255,63,.45);transform:translateY(-3px)}
+.c-card .val{font-size:18px;font-weight:500;letter-spacing:-.01em;word-break:break-word}
+.c-card .acts{display:flex;gap:8px;margin-top:auto;padding-top:14px;flex-wrap:wrap}
+.c-card .acts a,.c-card .acts button{font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;padding:8px 13px;border-radius:999px;border:1px solid var(--line-2);background:transparent;color:var(--muted);cursor:pointer;transition:all .2s}
+.c-card .acts a:hover,.c-card .acts button:hover{color:var(--text);border-color:var(--text)}
+.c-card .acts a.pri{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:500}
+.c-card .acts a.pri:hover{filter:brightness(1.08);color:var(--accent-ink)}
+@media (max-width:860px){.contact-cards{grid-template-columns:1fr}.about-cols{grid-template-columns:1fr!important}}
+
 /* REVEAL */
 .rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
 .rv.in{opacity:1;transform:none}
@@ -308,7 +344,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <p class="rv d2">Senior <strong>.NET Developer</strong> &amp; <strong>Team Lead</strong> building scalable APIs, microservices and event-driven cloud systems — and shipping faster with <strong>AI-assisted engineering</strong>.</p>
       <div class="hero-actions rv d3">
         <a href="#work" class="btn btn-ghost">View work</a>
-        <a href="mailto:sani.g252@gmail.com" class="btn btn-primary">Get in touch
+        <a href="#contact" class="btn btn-primary">Get in touch
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12L12 4M5 4h7v7"/></svg>
         </a>
       </div>
@@ -332,13 +368,25 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section class="sec" id="about">
   <div class="wrap">
     <div class="about-grid">
-      <div class="mono rv">(01) — About</div>
       <div>
-        <p class="about-text rv">I design and build the <em>backbone</em> of business software — the APIs, services and data layers that keep loans moving, patients scheduled and messages delivered. Seven years across C#, ASP.NET Core, SQL Server, Angular and AWS, leading teams from <em>architecture</em> to production.</p>
+        <div class="mono rv">(01) — About</div>
+        <ul class="facts rv d1">
+          <li><span class="mono">Based in</span>Islamabad, Pakistan</li>
+          <li><span class="mono">Experience</span>7+ years of production systems</li>
+          <li><span class="mono">Leading teams</span>Since 2019</li>
+          <li><span class="mono">Currently</span>Senior .NET Dev / Team Lead at Cyber Soft Vantage</li>
+          <li><span class="mono">Education</span>MCS, PMAS-Arid Agriculture University</li>
+        </ul>
+      </div>
+      <div>
+        <p class="about-text rv">I'm a backend-first engineer who turns messy business rules into <em>dependable</em> software — five-level loan approvals, hospital OPD and pharmacy flows, exam invigilation, payroll and patient scheduling. For more than seven years I've been the person teams count on to design the system, write the hard parts and keep it healthy in <em>production</em>.</p>
+        <p class="about-more rv d1">I've led development teams since 2019, so I care as much about <strong>how</strong> a team ships as <strong>what</strong> it ships: clear service boundaries, honest code reviews, pipelines that make deployments boring, and databases tuned before they become a problem. At Cyber Soft Vantage I introduced AI-assisted development — GitHub Copilot, Claude and Cursor — into the team's daily work for code generation, refactoring, unit tests, reviews and documentation.</p>
+        <p class="about-more rv d2">Outside client work I build things that push my own limits. <strong>Awaaz</strong>, my offline Urdu speech-to-text app, took me into model quantization, GPU acceleration and desktop installers — and proved that useful AI can run entirely on the everyday laptops people already own.</p>
         <div class="about-cols">
-          <div class="rv d1"><span class="mono accent">Architect</span><h3>Systems that scale</h3><p>Microservices, API gateways and serverless, event-driven backends on AWS Lambda &amp; DynamoDB.</p></div>
-          <div class="rv d2"><span class="mono accent">Lead</span><h3>Teams that ship</h3><p>Leading developers, reviewing code, owning CI/CD and production troubleshooting end to end.</p></div>
-          <div class="rv d3"><span class="mono accent">Accelerate</span><h3>AI-assisted delivery</h3><p>Copilot, Claude and Cursor built into the team's workflow for code, tests, reviews and docs.</p></div>
+          <div class="rv d1"><span class="mono accent">01 · Architect</span><h3>Systems built to scale</h3><p>Microservices behind an API Gateway, serverless event-driven backends on AWS Lambda &amp; DynamoDB, and clean service boundaries that let teams move independently.</p></div>
+          <div class="rv d2"><span class="mono accent">02 · Lead</span><h3>Teams that deliver</h3><p>Planning with business, QA and frontend teams, reviewing code, mentoring developers and owning releases, bug fixes and production troubleshooting.</p></div>
+          <div class="rv d3"><span class="mono accent">03 · Optimize</span><h3>Data that performs</h3><p>Database design, stored procedures and query tuning across SQL Server, MySQL and DynamoDB — speed fixed at the source, not patched on top.</p></div>
+          <div class="rv d4"><span class="mono accent">04 · Accelerate</span><h3>AI in the workflow</h3><p>Prompt engineering and AI-assisted coding, testing and debugging that raise delivery speed without lowering the bar on code quality.</p></div>
         </div>
       </div>
     </div>
@@ -400,7 +448,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section class="sec" id="experience" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head">
-      <div class="idx mono rv">(03) — Experience</div>
+      <div class="idx mono rv">(03) — Experience &amp; projects</div>
       <h2 class="rv d1">Seven years of <em>production code.</em></h2>
     </div>
 
@@ -412,38 +460,90 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       </div>
       <div>
         <h3>Senior .NET Developer / Team Lead <span class="co">at Cyber Soft Vantage</span></h3>
-        <p class="intro">Leading a team delivering .NET 8, ASP.NET Core and AWS serverless solutions across FinTech, Healthcare, Education and HR — and introducing AI-assisted development practices that raised delivery speed and code quality.</p>
+        <p class="intro">I lead a development team delivering .NET 8, ASP.NET Core and AWS serverless products across FinTech, Healthcare, Education and HR. I introduced AI-assisted development practices — GitHub Copilot, Claude and Cursor for code generation, refactoring, unit tests and code review — improving the team's delivery speed and code quality.</p>
         <div class="projects">
-          <div class="proj wide">
-            <div class="d">FinTech</div>
-            <h4>LMS &amp; IMS — Loan and Investor Management</h4>
-            <p>Microservices architecture behind a centralized API Gateway, with role-based approval workflows from Relationship Manager through Compliance, Operations, COO and CEO, and the full loan lifecycle from submission to processing.</p>
-            <div class="stack"><span>ASP.NET Web API</span><span>Microservices</span><span>API Gateway</span><span>RBAC</span></div>
-          </div>
-          <div class="proj">
-            <div class="d">Messaging</div>
+
+          <article class="proj wide">
+            <div class="proj-top"><span class="d">FinTech · Lending &amp; investment</span><span class="role">Architecture · Backend · Deployment</span></div>
+            <h4>LMS &amp; IMS — Loan and Investor Management Platform</h4>
+            <p>A platform that manages the complete life of a loan and the investors behind it — where every application must pass several levels of sign-off before money moves.</p>
+            <div class="chain-label mono">Approval workflow I implemented</div>
+            <div class="chain" aria-label="Approval chain">
+              <span>Application</span><i>→</i><span>Relationship Manager</span><i>→</i><span>Compliance</span><i>→</i><span>Operations</span><i>→</i><span>COO</span><i>→</i><span>CEO</span><i>→</i><span class="ok">Processing ✓</span>
+            </div>
+            <ul class="pts">
+              <li>Designed a microservices-based architecture with independent service boundaries using ASP.NET Web API.</li>
+              <li>Connected services through a centralized API Gateway for secure, scalable service-to-service communication.</li>
+              <li>Built role-based approval workflows across five levels, from Relationship Manager to CEO.</li>
+              <li>Delivered the end-to-end loan lifecycle: submission, review, multi-level approval and processing.</li>
+              <li>Worked with frontend, QA and business teams; handled deployments, bug fixes and production troubleshooting.</li>
+            </ul>
+            <div class="stack"><span>ASP.NET Web API</span><span>Microservices</span><span>API Gateway</span><span>RBAC</span><span>Workflow Automation</span><span>SQL Server</span></div>
+          </article>
+
+          <article class="proj wide">
+            <div class="proj-top"><span class="d">Platform · Notifications</span><span class="role">Serverless · Integrations · IaC</span></div>
             <h4>Messaging Event System</h4>
-            <p>Event-driven Email &amp; SMS platform with reusable templates, webhook delivery tracking and automated infrastructure.</p>
-            <div class="stack"><span>AWS Lambda</span><span>DynamoDB</span><span>Amazon Connect</span><span>CloudFormation</span></div>
-          </div>
-          <div class="proj">
-            <div class="d">Education</div>
+            <p>A shared, event-driven service that lets products send Email and SMS through one consistent API — with every message tracked after it leaves.</p>
+            <div class="chain-label mono">Event flow</div>
+            <div class="chain">
+              <span>Product event</span><i>→</i><span>API Gateway</span><i>→</i><span>AWS Lambda</span><i>→</i><span>DynamoDB</span><i>→</i><span>Intercom · Amazon Connect</span><i>→</i><span class="ok">Webhook tracking ✓</span>
+            </div>
+            <ul class="pts">
+              <li>Built the event-driven messaging platform on AWS Lambda, DynamoDB and AWS API Gateway.</li>
+              <li>Developed unified Email and SMS services with reusable outbound templates.</li>
+              <li>Implemented webhook-based delivery tracking and asynchronous notification workflows.</li>
+              <li>Automated infrastructure provisioning and deployments with AWS CloudFormation and CI/CD pipelines.</li>
+            </ul>
+            <div class="stack"><span>AWS Lambda</span><span>DynamoDB</span><span>API Gateway</span><span>Intercom</span><span>Amazon Connect</span><span>CloudFormation</span></div>
+          </article>
+
+          <article class="proj">
+            <div class="proj-top"><span class="d">Education</span><span class="role">Architect</span></div>
             <h4>DID — Digital Invigilate Desk</h4>
-            <p>Serverless, event-driven backend on .NET 8 Lambda with a generic Intercom / Amazon Connect messaging service.</p>
-            <div class="stack"><span>.NET 8</span><span>Lambda</span><span>API Gateway</span><span>Webhooks</span></div>
-          </div>
-          <div class="proj">
-            <div class="d">Healthcare</div>
-            <h4>Thera Manager — EHR</h4>
-            <p>REST APIs for Practice Management and Medical Billing; containerized services for testing and deployment.</p>
-            <div class="stack"><span>.NET 6</span><span>REST</span><span>Docker</span></div>
-          </div>
-          <div class="proj">
-            <div class="d">HR · Data</div>
-            <h4>HumRRO &amp; True Bid Data</h4>
-            <p>Enterprise assessment features with Kendo UI and SQL Server; .NET 8 Web APIs and service-layer logic.</p>
-            <div class="stack"><span>ASP.NET MVC</span><span>Kendo UI</span><span>.NET 8</span></div>
-          </div>
+            <p>Backend for a digital exam-invigilation platform.</p>
+            <ul class="pts">
+              <li>Architected a serverless, event-driven backend on AWS Lambda (.NET 8), DynamoDB and API Gateway.</li>
+              <li>Built a generic messaging service for Email and SMS via Intercom and Amazon Connect, with webhook event tracking.</li>
+              <li>Managed CI/CD deployments using AWS CloudFormation stacks.</li>
+            </ul>
+            <div class="stack"><span>.NET 8</span><span>Lambda</span><span>DynamoDB</span><span>CloudFormation</span></div>
+          </article>
+
+          <article class="proj">
+            <div class="proj-top"><span class="d">Healthcare · EHR</span><span class="role">Backend APIs</span></div>
+            <h4>Thera Manager — Electronic Health Records</h4>
+            <p>Practice management and billing for an Electronic Health Record system.</p>
+            <ul class="pts">
+              <li>Built REST APIs for the Practice Management and Medical Billing modules on .NET 6.</li>
+              <li>Containerized application services with Docker.</li>
+              <li>Supported testing and deployment.</li>
+            </ul>
+            <div class="stack"><span>.NET 6</span><span>REST APIs</span><span>Docker</span></div>
+          </article>
+
+          <article class="proj">
+            <div class="proj-top"><span class="d">HR · Assessment</span><span class="role">Full stack</span></div>
+            <h4>HumRRO — Assessment Platform</h4>
+            <p>Enterprise assessment platform for the Human Resources Research Organization.</p>
+            <ul class="pts">
+              <li>Developed assessment features covering UI integration and backend workflows.</li>
+              <li>Worked across ASP.NET MVC, Kendo UI and SQL Server.</li>
+            </ul>
+            <div class="stack"><span>ASP.NET MVC</span><span>Kendo UI</span><span>SQL Server</span></div>
+          </article>
+
+          <article class="proj">
+            <div class="proj-top"><span class="d">Data</span><span class="role">Backend APIs</span></div>
+            <h4>True Bid Data</h4>
+            <p>Backend services for the True Bid Data product.</p>
+            <ul class="pts">
+              <li>Developed backend Web APIs and service-layer business logic on .NET 8.</li>
+              <li>Supported API testing and debugging.</li>
+            </ul>
+            <div class="stack"><span>.NET 8</span><span>Web API</span></div>
+          </article>
+
         </div>
       </div>
     </div>
@@ -455,20 +555,30 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       </div>
       <div>
         <h3>ASP.NET Core Backend Developer <span class="co">at Signup Solution</span></h3>
-        <p class="intro">Backend modules for healthcare and enterprise management products, with a focus on clean data access and database performance.</p>
+        <p class="intro">Backend modules for a healthcare product and an enterprise management system, with a focus on clean data access and database performance.</p>
         <div class="projects">
-          <div class="proj">
-            <div class="d">Healthcare</div>
-            <h4>V-Care — EHR</h4>
-            <p>Practice, Patient, Schedule and Appointment modules on a handler-based architecture; optimized queries for performance.</p>
-            <div class="stack"><span>.NET 5</span><span>EF Core</span><span>Dapper</span></div>
-          </div>
-          <div class="proj">
-            <div class="d">Enterprise</div>
-            <h4>EzHubSpot</h4>
-            <p>REST APIs for Projects, Tasks, Payroll and Company modules, integrated with a Vue.js frontend on MySQL.</p>
+          <article class="proj">
+            <div class="proj-top"><span class="d">Healthcare · EHR</span><span class="role">Backend</span></div>
+            <h4>V-Care — Electronic Health Records</h4>
+            <p>Core clinical-operations modules for an EHR system.</p>
+            <ul class="pts">
+              <li>Implemented Practice, Patient, Schedule and Appointment modules on .NET 5 with a handler-based architecture.</li>
+              <li>Used Entity Framework Core and Dapper for data access.</li>
+              <li>Optimized queries and improved database performance.</li>
+            </ul>
+            <div class="stack"><span>.NET 5</span><span>EF Core</span><span>Dapper</span><span>SQL</span></div>
+          </article>
+          <article class="proj">
+            <div class="proj-top"><span class="d">Enterprise</span><span class="role">APIs · Database</span></div>
+            <h4>EzHubSpot — Enterprise Management System</h4>
+            <p>Business management suite for projects, tasks and payroll.</p>
+            <ul class="pts">
+              <li>Developed REST APIs for Projects, Tasks, Payroll and Company modules.</li>
+              <li>Integrated the APIs with a Vue.js frontend.</li>
+              <li>Designed and managed the MySQL database; handled maintenance, debugging and new features.</li>
+            </ul>
             <div class="stack"><span>ASP.NET Core</span><span>Vue.js</span><span>MySQL</span></div>
-          </div>
+          </article>
         </div>
       </div>
     </div>
@@ -480,26 +590,45 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       </div>
       <div>
         <h3>Full Stack Developer / Team Lead <span class="co">at Alberuni Tech</span></h3>
-        <p class="intro">Led hospital, workforce and CRM systems from database design to IIS deployment.</p>
+        <p class="intro">Led development of hospital, workforce and CRM systems — from database design and stored procedures to IIS deployment and production maintenance.</p>
         <div class="projects">
-          <div class="proj wide">
-            <div class="d">Healthcare</div>
+          <article class="proj wide">
+            <div class="proj-top"><span class="d">Healthcare · HIMS</span><span class="role">Team lead</span></div>
             <h4>Smart Care — Hospital Information Management System</h4>
-            <p>Led Registration, OPD, Pharmacy, Emergency and Operation Theatre modules; wrote stored procedures and reports and tuned SQL for performance.</p>
-            <div class="stack"><span>ASP.NET MVC</span><span>SQL Server</span><span>Stored Procedures</span></div>
-          </div>
-          <div class="proj">
-            <div class="d">Workforce</div>
-            <h4>StrateX</h4>
-            <p>Workforce management features, SQL Server query tuning, enhancements and production maintenance.</p>
+            <p>A hospital-wide system covering the patient journey from front desk to operation theatre.</p>
+            <div class="chain-label mono">Modules I led</div>
+            <div class="chain">
+              <span>Registration</span><span>OPD</span><span>Pharmacy</span><span>Emergency</span><span>Operation Theatre</span>
+            </div>
+            <ul class="pts">
+              <li>Led development of five core hospital modules using ASP.NET MVC and SQL Server.</li>
+              <li>Wrote stored procedures and reports for hospital operations.</li>
+              <li>Tuned SQL queries to improve database performance.</li>
+            </ul>
+            <div class="stack"><span>ASP.NET MVC</span><span>SQL Server</span><span>Stored Procedures</span><span>Reporting</span></div>
+          </article>
+          <article class="proj">
+            <div class="proj-top"><span class="d">Workforce</span><span class="role">Developer</span></div>
+            <h4>StrateX — Workforce Management</h4>
+            <p>Workforce management system.</p>
+            <ul class="pts">
+              <li>Developed workforce management features with ASP.NET MVC.</li>
+              <li>Improved SQL Server performance through query tuning.</li>
+              <li>Handled enhancements, bug fixes and production maintenance.</li>
+            </ul>
             <div class="stack"><span>ASP.NET MVC</span><span>SQL Server</span></div>
-          </div>
-          <div class="proj">
-            <div class="d">CRM</div>
-            <h4>Rudn Enclave</h4>
-            <p>Backend APIs with the Repository Pattern and EF Code-First design, deployed on IIS.</p>
-            <div class="stack"><span>EF Code-First</span><span>LINQ</span><span>IIS</span></div>
-          </div>
+          </article>
+          <article class="proj">
+            <div class="proj-top"><span class="d">CRM</span><span class="role">Backend</span></div>
+            <h4>Rudn Enclave — CRM System</h4>
+            <p>CRM system backend.</p>
+            <ul class="pts">
+              <li>Built scalable backend APIs with the Repository Pattern.</li>
+              <li>Designed the database with Entity Framework Code-First; wrote LINQ and SQL queries.</li>
+              <li>Deployed on IIS and supported ongoing maintenance.</li>
+            </ul>
+            <div class="stack"><span>EF Code-First</span><span>LINQ</span><span>Repository Pattern</span><span>IIS</span></div>
+          </article>
         </div>
       </div>
     </div>
@@ -552,7 +681,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="sec" id="education" style="padding-top:0">
+<section class="sec" id="education" style="padding-top:0;padding-bottom:40px">
   <div class="wrap">
     <div class="sec-head">
       <div class="idx mono rv">(05) — Education</div>
@@ -578,12 +707,32 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap">
     <div class="mono rv" style="margin-bottom:28px">(06) — Contact</div>
     <h2 class="rv d1">Let's build<br><em>something</em> solid.</h2>
-    <p class="rv d2">Hiring for a senior .NET or team lead role, or need a backend that holds up in production? I'd love to hear about it.</p>
-    <div class="contact-row rv d3">
-      <a class="mail" href="mailto:sani.g252@gmail.com">sani.g252@gmail.com
-        <svg width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12L12 4M5 4h7v7"/></svg>
-      </a>
-      <button class="copy-btn" id="copyBtn" type="button">Copy</button>
+    <p class="rv d2">Hiring for a senior .NET or team lead role, or need a backend that holds up in production? Reach me whichever way is easiest for you.</p>
+    <div class="contact-cards rv d3">
+      <div class="c-card">
+        <span class="mono">Email</span>
+        <span class="val">sani.g252@gmail.com</span>
+        <div class="acts">
+          <a class="pri" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sani.g252@gmail.com&amp;su=Hello%20Sohail" target="_blank" rel="noopener">Gmail</a>
+          <a href="mailto:sani.g252@gmail.com">Mail app</a>
+          <button type="button" data-copy="sani.g252@gmail.com">Copy</button>
+        </div>
+      </div>
+      <div class="c-card">
+        <span class="mono">Phone</span>
+        <span class="val">+92 315 6760819</span>
+        <div class="acts">
+          <a class="pri" href="tel:+923156760819">Call</a>
+          <button type="button" data-copy="+92 315 6760819">Copy</button>
+        </div>
+      </div>
+      <div class="c-card">
+        <span class="mono">WhatsApp</span>
+        <span class="val">+92 315 6760819</span>
+        <div class="acts">
+          <a class="pri" href="https://wa.me/923156760819" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+      </div>
     </div>
     <div class="loc mono rv d4">Islamabad, Pakistan · PKT (UTC+5)</div>
   </div>
@@ -648,11 +797,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     document.querySelectorAll('.fill').forEach(function(f){f.style.width=f.dataset.w+'%'});
   }
 
-  // copy email
-  var cb=document.getElementById('copyBtn');
-  cb.addEventListener('click',function(){
-    var done=function(){cb.textContent='Copied ✓';setTimeout(function(){cb.textContent='Copy'},1800)};
-    try{navigator.clipboard.writeText('sani.g252@gmail.com').then(done,function(){})}catch(e){}
+  // copy buttons
+  document.querySelectorAll('[data-copy]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var txt=b.getAttribute('data-copy'),label=b.textContent;
+      var done=function(){b.textContent='Copied ✓';setTimeout(function(){b.textContent=label},1800)};
+      if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(txt).then(done,fallback)}else{fallback()}
+      function fallback(){var t=document.createElement('textarea');t.value=txt;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(e){}document.body.removeChild(t)}
+    });
   });
 
   document.getElementById('yr').textContent=new Date().getFullYear();
