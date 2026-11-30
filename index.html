@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Sohail Nawaz — Senior .NET Developer & Team Lead</title>
+<meta name="description" content="Senior .NET Developer and Team Lead with 7+ years building scalable APIs, microservices and event-driven cloud systems with C#, .NET 8, SQL Server, Angular and AWS.">
+<meta name="theme-color" content="#0a0b0d">
+<meta property="og:title" content="Muhammad Sohail Nawaz — Senior .NET Developer">
+<meta property="og:description" content="7+ years building FinTech, Healthcare, Education and HR systems on .NET and AWS.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0b0d'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23d4ff3f'%3ESN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0b0d;
+  --bg-2:#101216;
+  --surface:#14161b;
+  --line:rgba(255,255,255,.07);
+  --line-2:rgba(255,255,255,.12);
+  --text:#ecebe6;
+  --muted:#8b9099;
+  --dim:#5c616b;
+  --accent:#d4ff3f;
+  --accent-ink:#0a0b0d;
+  --accent-soft:rgba(212,255,63,.08);
+  --serif:"Instrument Serif",Georgia,serif;
+  --sans:"Inter",system-ui,-apple-system,Segoe UI,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  --max:1180px;
+  --pad:clamp(20px,5vw,48px);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg);color:var(--text);font-family:var(--sans);
+  font-size:16px;line-height:1.65;font-weight:400;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+::selection{background:var(--accent);color:var(--accent-ink)}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+
+/* grain + ambient glow */
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.035;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.glow{
+  position:absolute;top:-30vh;right:-20vw;width:80vw;height:80vw;max-width:1100px;max-height:1100px;
+  background:radial-gradient(circle,rgba(212,255,63,.10) 0%,rgba(212,255,63,0) 60%);
+  pointer-events:none;z-index:0;filter:blur(20px);
+}
+
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad);position:relative;z-index:1}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.accent{color:var(--accent)}
+
+/* NAV */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  transition:background .3s,border-color .3s,backdrop-filter .3s;border-bottom:1px solid transparent;
+}
+.nav.scrolled{background:rgba(10,11,13,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:var(--serif);font-style:italic;font-size:26px;letter-spacing:-.01em}
+.logo span{color:var(--accent)}
+.nav ul{display:flex;gap:32px;list-style:none}
+.nav ul a{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);transition:color .2s}
+.nav ul a:hover{color:var(--text)}
+.nav ul a b{color:var(--dim);font-weight:400;margin-right:6px}
+.nav-cta{
+  font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;
+  border:1px solid var(--line-2);padding:9px 16px;border-radius:999px;transition:all .25s;
+}
+.nav-cta:hover{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.menu-btn{display:none;background:none;border:0;color:var(--text);cursor:pointer;padding:8px}
+
+/* HERO */
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;position:relative;padding:120px 0 60px;overflow:hidden}
+.status{display:inline-flex;align-items:center;gap:10px;margin-bottom:36px}
+.status .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(212,255,63,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(212,255,63,.55)}70%{box-shadow:0 0 0 10px rgba(212,255,63,0)}100%{box-shadow:0 0 0 0 rgba(212,255,63,0)}}
+.hero h1{
+  font-family:var(--serif);font-weight:400;
+  font-size:clamp(52px,10.5vw,150px);line-height:.92;letter-spacing:-.035em;
+}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero h1 .thin{color:var(--muted)}
+.hero-sub{
+  display:grid;grid-template-columns:1.3fr 1fr;gap:48px;margin-top:56px;align-items:end;
+}
+.hero-sub p{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:560px;line-height:1.6}
+.hero-sub p strong{color:var(--text);font-weight:500}
+.hero-actions{display:flex;gap:14px;justify-content:flex-end;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:500;
+  padding:14px 22px;border-radius:999px;transition:transform .25s,background .25s,color .25s,border-color .25s;
+}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--line-2)}
+.btn-ghost:hover{border-color:var(--text)}
+.btn svg{width:16px;height:16px;transition:transform .25s}
+.btn:hover svg{transform:translate(2px,-2px)}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:80px}
+.stat{padding:28px 24px 0 0}
+.stat+.stat{padding-left:24px;border-left:1px solid var(--line)}
+.stat .n{font-family:var(--serif);font-size:clamp(40px,5vw,64px);line-height:1;letter-spacing:-.02em}
+.stat .n sup{font-size:.45em;color:var(--accent);vertical-align:top;margin-left:2px;position:relative;top:.25em}
+.stat .l{margin-top:10px}
+
+/* SECTION SCAFFOLD */
+section{position:relative}
+.sec{padding:clamp(90px,12vw,160px) 0}
+.sec-head{display:grid;grid-template-columns:220px 1fr;gap:40px;margin-bottom:64px}
+.sec-head .idx{padding-top:14px}
+.sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(38px,5.4vw,72px);line-height:1;letter-spacing:-.025em}
+.sec-head h2 em{font-style:italic;color:var(--muted)}
+.divider{height:1px;background:var(--line)}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:220px 1fr;gap:40px}
+.about-text{font-size:clamp(20px,2.2vw,28px);line-height:1.5;letter-spacing:-.01em;font-weight:300}
+.about-text em{font-family:var(--serif);font-style:italic;color:var(--accent);font-size:1.08em}
+.about-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:64px}
+.about-cols div{border-top:1px solid var(--line);padding-top:20px}
+.about-cols h3{font-size:15px;font-weight:500;margin:10px 0 8px}
+.about-cols p{color:var(--muted);font-size:15px}
+
+/* FEATURED: AWAAZ */
+.feature{
+  border:1px solid var(--line);border-radius:28px;overflow:hidden;
+  background:linear-gradient(180deg,var(--bg-2),var(--bg));
+  display:grid;grid-template-columns:1.1fr 1fr;
+}
+.feature-copy{padding:clamp(28px,4vw,56px)}
+.tag-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.tag{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:6px 11px;border-radius:999px;border:1px solid var(--line-2);color:var(--muted)}
+.tag.hot{background:var(--accent-soft);border-color:rgba(212,255,63,.3);color:var(--accent)}
+.feature h3{font-family:var(--serif);font-weight:400;font-size:clamp(48px,6vw,84px);line-height:.95;letter-spacing:-.03em}
+.feature h3 .ur{font-family:var(--serif);color:var(--muted);font-size:.5em;margin-left:12px;vertical-align:middle}
+.feature .lede{color:var(--muted);font-size:17px;margin:20px 0 32px;max-width:480px}
+.feature ul{list-style:none;display:grid;gap:14px}
+.feature li{display:grid;grid-template-columns:22px 1fr;gap:8px;font-size:15px;color:#c9c8c3}
+.feature li::before{content:"→";color:var(--accent);font-family:var(--mono)}
+.feature-viz{
+  border-left:1px solid var(--line);padding:clamp(28px,4vw,56px);
+  display:flex;flex-direction:column;justify-content:space-between;gap:40px;
+  background:
+    linear-gradient(var(--line) 1px,transparent 1px) 0 0/100% 40px,
+    linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/40px 100%;
+  background-color:#0c0d10;
+}
+.wave{display:flex;align-items:center;gap:4px;height:90px}
+.wave i{flex:1;height:100%;background:var(--accent);border-radius:2px;opacity:.85;animation:wv 1.4s ease-in-out infinite;transform-origin:center}
+@keyframes wv{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+.transcript{font-family:var(--mono);font-size:13px;color:var(--muted);border:1px solid var(--line-2);border-radius:14px;padding:16px 18px;background:rgba(10,11,13,.8)}
+.transcript .u{display:block;font-family:"Noto Nastaliq Urdu",var(--serif);direction:rtl;text-align:right;color:var(--text);font-size:20px;margin-top:6px;line-height:1.8}
+.caret{display:inline-block;width:8px;height:1em;background:var(--accent);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.mem h4{font-weight:500;font-size:14px;margin-bottom:16px;display:flex;justify-content:space-between}
+.bar{display:grid;grid-template-columns:70px 1fr 70px;align-items:center;gap:12px;margin-bottom:10px;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.bar .track{height:10px;border-radius:6px;background:rgba(255,255,255,.05);overflow:hidden}
+.bar .fill{height:100%;border-radius:6px;width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.bar.before .fill{background:#3a3e46}
+.bar.after .fill{background:var(--accent)}
+.bar .v{text-align:right;color:var(--text)}
+.mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mini-stats div{border:1px solid var(--line-2);border-radius:14px;padding:14px 16px;background:rgba(10,11,13,.8)}
+.mini-stats b{display:block;font-family:var(--serif);font-weight:400;font-size:34px;line-height:1}
+
+/* EXPERIENCE */
+.job{display:grid;grid-template-columns:220px 1fr;gap:40px;padding:48px 0;border-top:1px solid var(--line)}
+.job:last-child{border-bottom:1px solid var(--line)}
+.job-meta .when{font-family:var(--mono);font-size:13px;color:var(--text)}
+.job-meta .where{color:var(--muted);font-size:14px;margin-top:6px}
+.job-meta .now{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.job-meta .now::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.job h3{font-size:clamp(24px,2.6vw,32px);font-weight:500;letter-spacing:-.02em;line-height:1.2}
+.job h3 .co{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--muted)}
+.job .intro{color:var(--muted);margin:14px 0 28px;max-width:720px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.proj{background:var(--bg);padding:24px;transition:background .3s}
+.proj:hover{background:var(--surface)}
+.proj .d{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.proj h4{font-size:17px;font-weight:500;margin:8px 0 8px;letter-spacing:-.01em}
+.proj p{color:var(--muted);font-size:14px;line-height:1.6}
+.proj .stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.proj .stack span{font-family:var(--mono);font-size:11px;color:var(--muted);background:rgba(255,255,255,.04);padding:3px 8px;border-radius:6px}
+.proj.wide{grid-column:span 2}
+
+/* DOMAINS MARQUEE */
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:26px 0;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marquee-track{display:flex;gap:56px;width:max-content;animation:mq 40s linear infinite}
+.marquee span{font-family:var(--serif);font-size:clamp(32px,4vw,52px);letter-spacing:-.02em;white-space:nowrap;display:flex;align-items:center;gap:56px}
+.marquee span::after{content:"✦";font-size:.4em;color:var(--accent)}
+.marquee span:nth-child(even){font-style:italic;color:var(--muted)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* SKILLS */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skill{border:1px solid var(--line);border-radius:20px;padding:28px;background:var(--bg-2);transition:border-color .3s,transform .3s}
+.skill:hover{border-color:var(--line-2);transform:translateY(-3px)}
+.skill.span2{grid-column:span 2}
+.skill .ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);margin-bottom:20px}
+.skill .ico svg{width:20px;height:20px}
+.skill h3{font-size:17px;font-weight:500;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips span{font-size:13px;padding:6px 11px;border-radius:8px;border:1px solid var(--line);color:#c4c3be;transition:all .2s}
+.chips span:hover{border-color:var(--accent);color:var(--accent)}
+.skill.ai{background:linear-gradient(135deg,rgba(212,255,63,.07),var(--bg-2) 55%);border-color:rgba(212,255,63,.18)}
+
+/* EDUCATION */
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.edu-card{border-top:1px solid var(--line-2);padding:28px 0}
+.edu-card .yr{font-family:var(--mono);font-size:13px;color:var(--accent)}
+.edu-card h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3vw,40px);line-height:1.1;margin:12px 0 8px;letter-spacing:-.015em}
+.edu-card p{color:var(--muted)}
+
+/* CONTACT */
+.contact{text-align:center;padding:clamp(60px,8vw,110px) 0 120px;position:relative;overflow:hidden}
+.contact .glow2{position:absolute;left:50%;bottom:-40%;transform:translateX(-50%);width:900px;height:900px;background:radial-gradient(circle,rgba(212,255,63,.12),transparent 60%);pointer-events:none}
+.contact h2{font-family:var(--serif);font-weight:400;font-size:clamp(56px,11vw,160px);line-height:.9;letter-spacing:-.04em;position:relative}
+.contact h2 em{color:var(--accent)}
+.contact p{color:var(--muted);max-width:520px;margin:28px auto 44px;font-size:18px;position:relative}
+.mail{
+  display:inline-flex;align-items:center;gap:14px;font-size:clamp(18px,2.4vw,28px);font-weight:400;
+  border-bottom:1px solid var(--line-2);padding-bottom:8px;transition:border-color .3s,color .3s;position:relative;
+}
+.mail:hover{border-color:var(--accent);color:var(--accent)}
+.copy-btn{
+  margin-left:4px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  background:transparent;color:var(--muted);border:1px solid var(--line-2);border-radius:999px;padding:6px 12px;cursor:pointer;transition:all .2s;
+}
+.copy-btn:hover{color:var(--text);border-color:var(--text)}
+.contact-row{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;position:relative}
+.loc{margin-top:36px;position:relative}
+
+footer{border-top:1px solid var(--line);padding:28px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+/* RESPONSIVE */
+@media (max-width:960px){
+  .nav ul,.nav-cta{display:none}
+  .menu-btn{display:block}
+  .nav.open ul{display:flex;flex-direction:column;position:absolute;top:68px;left:0;right:0;background:rgba(10,11,13,.97);padding:24px var(--pad) 32px;gap:22px;border-bottom:1px solid var(--line)}
+  .hero-sub{grid-template-columns:1fr;gap:32px}
+  .hero-actions{justify-content:flex-start}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(3){padding-left:0;border-left:0}
+  .stat{padding-bottom:24px}
+  .sec-head,.about-grid,.job{grid-template-columns:1fr;gap:16px}
+  .about-cols{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr}
+  .feature-viz{border-left:0;border-top:1px solid var(--line)}
+  .skills{grid-template-columns:1fr 1fr}
+  .skill.span2{grid-column:span 2}
+}
+@media (max-width:640px){
+  .projects{grid-template-columns:1fr}
+  .proj.wide{grid-column:auto}
+  .skills{grid-template-columns:1fr}
+  .skill.span2{grid-column:auto}
+  .edu{grid-template-columns:1fr}
+  .stat .n{font-size:40px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Home">Sohail<span>.</span></a>
+    <ul id="menu">
+      <li><a href="#about"><b>01</b>About</a></li>
+      <li><a href="#work"><b>02</b>Featured</a></li>
+      <li><a href="#experience"><b>03</b>Experience</a></li>
+      <li><a href="#skills"><b>04</b>Skills</a></li>
+      <li><a href="#contact"><b>05</b>Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Let's talk</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="glow"></div>
+  <div class="wrap">
+    <div class="status rv"><span class="dot"></span><span class="mono">Islamabad, Pakistan — open to opportunities</span></div>
+    <h1 class="rv d1">Muhammad<br><em>Sohail</em> Nawaz<span class="thin">.</span></h1>
+    <div class="hero-sub">
+      <p class="rv d2">Senior <strong>.NET Developer</strong> &amp; <strong>Team Lead</strong> building scalable APIs, microservices and event-driven cloud systems — and shipping faster with <strong>AI-assisted engineering</strong>.</p>
+      <div class="hero-actions rv d3">
+        <a href="#work" class="btn btn-ghost">View work</a>
+        <a href="mailto:sani.g252@gmail.com" class="btn btn-primary">Get in touch
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12L12 4M5 4h7v7"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="stats rv d4">
+      <div class="stat"><div class="n" data-count="7">0<sup>+</sup></div><div class="l mono">Years in production</div></div>
+      <div class="stat"><div class="n" data-count="15">0<sup>+</sup></div><div class="l mono">Products delivered</div></div>
+      <div class="stat"><div class="n" data-count="6">0</div><div class="l mono">Industry domains</div></div>
+      <div class="stat"><div class="n">.NET<sup>8</sup></div><div class="l mono">Current stack</div></div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>FinTech</span><span>Healthcare · EHR</span><span>Education</span><span>Human Resources</span><span>CRM</span><span>Workforce Management</span>
+    <span>FinTech</span><span>Healthcare · EHR</span><span>Education</span><span>Human Resources</span><span>CRM</span><span>Workforce Management</span>
+  </div>
+</div>
+
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="mono rv">(01) — About</div>
+      <div>
+        <p class="about-text rv">I design and build the <em>backbone</em> of business software — the APIs, services and data layers that keep loans moving, patients scheduled and messages delivered. Seven years across C#, ASP.NET Core, SQL Server, Angular and AWS, leading teams from <em>architecture</em> to production.</p>
+        <div class="about-cols">
+          <div class="rv d1"><span class="mono accent">Architect</span><h3>Systems that scale</h3><p>Microservices, API gateways and serverless, event-driven backends on AWS Lambda &amp; DynamoDB.</p></div>
+          <div class="rv d2"><span class="mono accent">Lead</span><h3>Teams that ship</h3><p>Leading developers, reviewing code, owning CI/CD and production troubleshooting end to end.</p></div>
+          <div class="rv d3"><span class="mono accent">Accelerate</span><h3>AI-assisted delivery</h3><p>Copilot, Claude and Cursor built into the team's workflow for code, tests, reviews and docs.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="idx mono rv">(02) — Featured project</div>
+      <h2 class="rv d1">Speech to text, <em>fully offline.</em></h2>
+    </div>
+
+    <article class="feature rv">
+      <div class="feature-copy">
+        <div class="tag-row">
+          <span class="tag hot">Personal project · 2026</span>
+          <span class="tag">Windows Desktop</span>
+          <span class="tag">On-device AI</span>
+        </div>
+        <h3>Awaaz<span class="ur">آواز</span></h3>
+        <p class="lede">A Windows app that turns spoken Urdu into text in real time — with no internet, no cloud and no admin rights. Built with Claude as an AI pair-programmer.</p>
+        <ul>
+          <li>Runs OpenAI Whisper models locally through Whisper.net (whisper.cpp) with Vulkan GPU acceleration.</li>
+          <li>Converted and quantized Urdu-trained Whisper models to GGML (f16 / q8_0) so they run on everyday laptops.</li>
+          <li>Hardware-aware model selection detects GPU, CPU and RAM to pick the right model automatically.</li>
+          <li>On-demand accuracy pass re-transcribes with a larger model while preserving the user's edits.</li>
+          <li>Shipped as a no-admin installer bundling the .NET runtime, models and WebView2.</li>
+        </ul>
+        <div class="tag-row" style="margin:32px 0 0">
+          <span class="tag">C#</span><span class="tag">.NET</span><span class="tag">WPF</span><span class="tag">Blazor</span><span class="tag">Whisper.net</span><span class="tag">Vulkan</span><span class="tag">Python</span><span class="tag">Inno Setup</span>
+        </div>
+      </div>
+      <div class="feature-viz">
+        <div>
+          <div class="mono" style="margin-bottom:14px">● Listening — offline</div>
+          <div class="wave" id="wave"></div>
+        </div>
+        <div class="transcript">
+          <span>transcript.ur</span>
+          <span class="u">آپ کی آواز، آپ کے کمپیوٹر پر<span class="caret"></span></span>
+        </div>
+        <div class="mem" id="mem">
+          <h4><span>Memory footprint</span><span class="mono accent">−75%</span></h4>
+          <div class="bar before"><span>Before</span><div class="track"><div class="fill" data-w="100"></div></div><span class="v">~1.3 GB</span></div>
+          <div class="bar after"><span>After</span><div class="track"><div class="fill" data-w="25"></div></div><span class="v">~330 MB</span></div>
+        </div>
+        <div class="mini-stats">
+          <div><b>~2s</b><span class="mono">Latency</span></div>
+          <div><b>0</b><span class="mono">Cloud calls</span></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="sec" id="experience" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="idx mono rv">(03) — Experience</div>
+      <h2 class="rv d1">Seven years of <em>production code.</em></h2>
+    </div>
+
+    <div class="job rv">
+      <div class="job-meta">
+        <div class="when">Oct 2022 — Present</div>
+        <div class="where">Cyber Soft Vantage<br>Islamabad</div>
+        <div class="now">Current role</div>
+      </div>
+      <div>
+        <h3>Senior .NET Developer / Team Lead <span class="co">at Cyber Soft Vantage</span></h3>
+        <p class="intro">Leading a team delivering .NET 8, ASP.NET Core and AWS serverless solutions across FinTech, Healthcare, Education and HR — and introducing AI-assisted development practices that raised delivery speed and code quality.</p>
+        <div class="projects">
+          <div class="proj wide">
+            <div class="d">FinTech</div>
+            <h4>LMS &amp; IMS — Loan and Investor Management</h4>
+            <p>Microservices architecture behind a centralized API Gateway, with role-based approval workflows from Relationship Manager through Compliance, Operations, COO and CEO, and the full loan lifecycle from submission to processing.</p>
+            <div class="stack"><span>ASP.NET Web API</span><span>Microservices</span><span>API Gateway</span><span>RBAC</span></div>
+          </div>
+          <div class="proj">
+            <div class="d">Messaging</div>
+            <h4>Messaging Event System</h4>
+            <p>Event-driven Email &amp; SMS platform with reusable templates, webhook delivery tracking and automated infrastructure.</p>
+            <div class="stack"><span>AWS Lambda</span><span>DynamoDB</span><span>Amazon Connect</span><span>CloudFormation</span></div>
+          </div>
+          <div class="proj">
+            <div class="d">Education</div>
+            <h4>DID — Digital Invigilate Desk</h4>
+            <p>Serverless, event-driven backend on .NET 8 Lambda with a generic Intercom / Amazon Connect messaging service.</p>
+            <div class="stack"><span>.NET 8</span><span>Lambda</span><span>API Gateway</span><span>Webhooks</span></div>
+          </div>
+          <div class="proj">
+            <div class="d">Healthcare</div>
+            <h4>Thera Manager — EHR</h4>
+            <p>REST APIs for Practice Management and Medical Billing; containerized services for testing and deployment.</p>
+            <div class="stack"><span>.NET 6</span><span>REST</span><span>Docker</span></div>
+          </div>
+          <div class="proj">
+            <div class="d">HR · Data</div>
+            <h4>HumRRO &amp; True Bid Data</h4>
+            <p>Enterprise assessment features with Kendo UI and SQL Server; .NET 8 Web APIs and service-layer logic.</p>
+            <div class="stack"><span>ASP.NET MVC</span><span>Kendo UI</span><span>.NET 8</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="job rv">
+      <div class="job-meta">
+        <div class="when">Jan 2022 — Nov 2024</div>
+        <div class="where">Signup Solution<br>Rawalpindi · Part-time</div>
+      </div>
+      <div>
+        <h3>ASP.NET Core Backend Developer <span class="co">at Signup Solution</span></h3>
+        <p class="intro">Backend modules for healthcare and enterprise management products, with a focus on clean data access and database performance.</p>
+        <div class="projects">
+          <div class="proj">
+            <div class="d">Healthcare</div>
+            <h4>V-Care — EHR</h4>
+            <p>Practice, Patient, Schedule and Appointment modules on a handler-based architecture; optimized queries for performance.</p>
+            <div class="stack"><span>.NET 5</span><span>EF Core</span><span>Dapper</span></div>
+          </div>
+          <div class="proj">
+            <div class="d">Enterprise</div>
+            <h4>EzHubSpot</h4>
+            <p>REST APIs for Projects, Tasks, Payroll and Company modules, integrated with a Vue.js frontend on MySQL.</p>
+            <div class="stack"><span>ASP.NET Core</span><span>Vue.js</span><span>MySQL</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="job rv">
+      <div class="job-meta">
+        <div class="when">Feb 2019 — Nov 2022</div>
+        <div class="where">Alberuni Tech<br>Islamabad</div>
+      </div>
+      <div>
+        <h3>Full Stack Developer / Team Lead <span class="co">at Alberuni Tech</span></h3>
+        <p class="intro">Led hospital, workforce and CRM systems from database design to IIS deployment.</p>
+        <div class="projects">
+          <div class="proj wide">
+            <div class="d">Healthcare</div>
+            <h4>Smart Care — Hospital Information Management System</h4>
+            <p>Led Registration, OPD, Pharmacy, Emergency and Operation Theatre modules; wrote stored procedures and reports and tuned SQL for performance.</p>
+            <div class="stack"><span>ASP.NET MVC</span><span>SQL Server</span><span>Stored Procedures</span></div>
+          </div>
+          <div class="proj">
+            <div class="d">Workforce</div>
+            <h4>StrateX</h4>
+            <p>Workforce management features, SQL Server query tuning, enhancements and production maintenance.</p>
+            <div class="stack"><span>ASP.NET MVC</span><span>SQL Server</span></div>
+          </div>
+          <div class="proj">
+            <div class="d">CRM</div>
+            <h4>Rudn Enclave</h4>
+            <p>Backend APIs with the Repository Pattern and EF Code-First design, deployed on IIS.</p>
+            <div class="stack"><span>EF Code-First</span><span>LINQ</span><span>IIS</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="skills" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="idx mono rv">(04) — Toolkit</div>
+      <h2 class="rv d1">The stack I <em>reach for.</em></h2>
+    </div>
+    <div class="skills">
+      <div class="skill span2 rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div>
+        <h3>Backend</h3>
+        <div class="chips"><span>C#</span><span>ASP.NET Core</span><span>.NET 8</span><span>.NET 6</span><span>ASP.NET MVC</span><span>Web API</span><span>EF Core</span><span>Dapper</span><span>LINQ</span><span>Repository Pattern</span><span>Handler-Based Architecture</span><span>SOLID</span></div>
+      </div>
+      <div class="skill ai rv d1">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M6 18l2-2M16 8l2-2"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>AI-Assisted Engineering</h3>
+        <div class="chips"><span>Claude</span><span>GitHub Copilot</span><span>Cursor</span><span>ChatGPT</span><span>Whisper.net</span><span>GGML Quantization</span><span>On-device AI</span></div>
+      </div>
+      <div class="skill rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 18a4 4 0 01-.5-7.97A6 6 0 0118 9a4.5 4.5 0 01-.5 9H7z"/></svg></div>
+        <h3>AWS Cloud</h3>
+        <div class="chips"><span>Lambda</span><span>API Gateway</span><span>DynamoDB</span><span>S3</span><span>EC2</span><span>ECS / ECR</span><span>Secrets Manager</span><span>SES</span><span>Amazon Connect</span><span>CloudFormation</span></div>
+      </div>
+      <div class="skill rv d1">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 11l10-5M7 13l10 5"/></svg></div>
+        <h3>Architecture</h3>
+        <div class="chips"><span>Microservices</span><span>Event-Driven</span><span>API Gateway</span><span>RabbitMQ</span><span>Redis</span><span>SignalR</span><span>WebRTC</span><span>Webhooks</span><span>RBAC</span></div>
+      </div>
+      <div class="skill rv d2">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></div>
+        <h3>Data</h3>
+        <div class="chips"><span>SQL Server</span><span>T-SQL</span><span>MySQL</span><span>DynamoDB</span><span>Stored Procedures</span><span>Query Tuning</span><span>Migrations</span></div>
+      </div>
+      <div class="skill rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg></div>
+        <h3>Frontend</h3>
+        <div class="chips"><span>Angular</span><span>Blazor</span><span>WPF</span><span>Vue.js</span><span>TypeScript</span><span>Kendo UI</span><span>Bootstrap</span></div>
+      </div>
+      <div class="skill span2 rv d1">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12a8 8 0 0114-5.3M20 12a8 8 0 01-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div>
+        <h3>DevOps &amp; Workflow</h3>
+        <div class="chips"><span>Docker</span><span>Azure DevOps</span><span>CI/CD Pipelines</span><span>Git</span><span>Bitbucket</span><span>IIS</span><span>Postman</span><span>Swagger</span><span>JIRA</span><span>ClickUp</span><span>Agile / Scrum</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="education" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="idx mono rv">(05) — Education</div>
+      <h2 class="rv d1">Computer Science, <em>twice.</em></h2>
+    </div>
+    <div class="edu">
+      <div class="edu-card rv">
+        <div class="yr">2016 — 2018</div>
+        <h3>Master of Computer Science</h3>
+        <p>PMAS-Arid Agriculture University (UIIT), Rawalpindi</p>
+      </div>
+      <div class="edu-card rv d1">
+        <div class="yr">2014 — 2016</div>
+        <h3>BSc, Computer Science</h3>
+        <p>Bahauddin Zakariya University (BZU), Multan</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="glow2"></div>
+  <div class="wrap">
+    <div class="mono rv" style="margin-bottom:28px">(06) — Contact</div>
+    <h2 class="rv d1">Let's build<br><em>something</em> solid.</h2>
+    <p class="rv d2">Hiring for a senior .NET or team lead role, or need a backend that holds up in production? I'd love to hear about it.</p>
+    <div class="contact-row rv d3">
+      <a class="mail" href="mailto:sani.g252@gmail.com">sani.g252@gmail.com
+        <svg width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12L12 4M5 4h7v7"/></svg>
+      </a>
+      <button class="copy-btn" id="copyBtn" type="button">Copy</button>
+    </div>
+    <div class="loc mono rv d4">Islamabad, Pakistan · PKT (UTC+5)</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="mono">© <span id="yr">2026</span> Muhammad Sohail Nawaz</span>
+    <a href="#top" class="mono">Back to top ↑</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // nav background on scroll
+  var nav=document.getElementById('nav');
+  var onScroll=function(){nav.classList.toggle('scrolled',window.scrollY>20)};
+  onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+
+  // mobile menu
+  var btn=document.getElementById('menuBtn');
+  btn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',open);
+  });
+  document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');btn.setAttribute('aria-expanded','false')})});
+
+  // waveform bars
+  var wave=document.getElementById('wave');
+  for(var i=0;i<42;i++){
+    var b=document.createElement('i');
+    b.style.animationDelay=(-(Math.random()*1.4)).toFixed(2)+'s';
+    b.style.animationDuration=(0.9+Math.random()*0.9).toFixed(2)+'s';
+    wave.appendChild(b);
+  }
+
+  // reveal + counters + bars
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function count(el){
+    var target=+el.dataset.count, sup=el.querySelector('sup'), supHTML=sup?sup.outerHTML:'';
+    if(reduce){el.innerHTML=target+supHTML;return}
+    var start=null,dur=1400;
+    function step(t){
+      if(!start)start=t;var p=Math.min((t-start)/dur,1);var e=1-Math.pow(1-p,3);
+      el.innerHTML=Math.round(target*e)+supHTML;if(p<1)requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting)return;
+        var t=en.target;t.classList.add('in');
+        t.querySelectorAll('[data-count]').forEach(count);
+        t.querySelectorAll('.fill').forEach(function(f){f.style.width=f.dataset.w+'%'});
+        io.unobserve(t);
+      });
+    },{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  }else{
+    document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')});
+    document.querySelectorAll('[data-count]').forEach(count);
+    document.querySelectorAll('.fill').forEach(function(f){f.style.width=f.dataset.w+'%'});
+  }
+
+  // copy email
+  var cb=document.getElementById('copyBtn');
+  cb.addEventListener('click',function(){
+    var done=function(){cb.textContent='Copied ✓';setTimeout(function(){cb.textContent='Copy'},1800)};
+    try{navigator.clipboard.writeText('sani.g252@gmail.com').then(done,function(){})}catch(e){}
+  });
+
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
