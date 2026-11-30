@@ -344,6 +344,78 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media (max-width:640px){.stack .lt{font-size:19px}.stack .ls{display:none}.stack .ln{font-size:13px}.stack .lt{transform:translateY(8px)}.stack .ln{transform:translateY(8px)}}
 @media (prefers-reduced-motion:reduce){.stack .ly{animation:none;opacity:1;transform:none}}
 
+/* ===== AI & INFRA ===== */
+.ai-intro{max-width:720px;color:var(--muted);font-size:clamp(16px,1.4vw,19px);line-height:1.65;margin:-24px 0 40px 260px}
+.ai-tools{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ai-tool{display:flex;gap:18px;align-items:flex-start;border:1px solid var(--line);border-radius:20px;padding:24px;background:var(--bg-2);transition:border-color .3s,transform .3s;position:relative;overflow:hidden}
+.ai-tool:after{content:"";position:absolute;inset:auto -40% -60% auto;width:180px;height:180px;border-radius:50%;background:radial-gradient(closest-side,var(--tc,#d4ff3f),transparent);opacity:.07;transition:opacity .3s}
+.ai-tool:hover{border-color:var(--tc,var(--line-2));transform:translateY(-3px)}
+.ai-tool:hover:after{opacity:.16}
+.at-badge{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-family:var(--mono);font-size:14px;font-weight:600;color:var(--tc,var(--accent));border:1px solid var(--tc,var(--accent));background:rgba(255,255,255,.03)}
+.ai-tool h3{font-size:17px;font-weight:500}
+.at-role{font-size:10.5px!important;color:var(--tc,var(--accent))!important;margin:4px 0 10px;letter-spacing:.06em!important}
+.ai-tool p:not(.at-role){font-size:14px;color:var(--muted);line-height:1.6}
+.at-team{--tc:#d4ff3f;background:linear-gradient(135deg,rgba(212,255,63,.07),var(--bg-2) 60%);border-color:rgba(212,255,63,.18)}
+.pe{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:72px;border:1px solid var(--line);border-radius:24px;padding:40px;background:var(--bg-2)}
+.pe-k{font-size:11px!important;letter-spacing:.12em!important}
+.pe-h{font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.8vw,38px);line-height:1.1;margin:12px 0 26px}
+.pe-h em{font-style:italic;color:var(--muted)}
+.pe-steps{list-style:none;padding:0;margin:0;display:grid;gap:4px;position:relative}
+.pe-steps:before{content:"";position:absolute;left:15px;top:14px;bottom:14px;width:1px;background:var(--line-2)}
+.pe-steps li{display:grid;grid-template-columns:32px 92px 1fr;align-items:center;gap:12px;padding:8px 10px 8px 0;border-radius:10px;transition:background .3s}
+.pe-steps b{position:relative;z-index:1;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-family:var(--mono);font-size:10px;font-weight:500;color:var(--dim);background:var(--bg);border:1px solid var(--line-2);transition:all .3s}
+.pe-steps span{font-size:15px;font-weight:500;color:var(--muted);transition:color .3s}
+.pe-steps small{font-family:var(--mono);font-size:11px;color:var(--dim)}
+.pe-steps li.on{background:rgba(212,255,63,.05)}
+.pe-steps li.on b{color:var(--accent-ink);background:var(--accent);border-color:var(--accent);box-shadow:0 0 18px rgba(212,255,63,.5)}
+.pe-steps li.on span{color:var(--text)}
+.pe-steps li.done b{color:var(--accent);border-color:rgba(212,255,63,.5)}
+.pe-card{border:1px solid var(--line-2);border-radius:16px;background:#0d0f13;overflow:hidden;box-shadow:0 30px 70px -30px rgba(0,0,0,.8),0 0 60px -30px rgba(212,255,63,.25)}
+.pe-bar{display:flex;align-items:center;gap:10px;height:40px;padding:0 14px;border-bottom:1px solid var(--line);font-size:11px!important;text-transform:none!important;letter-spacing:0!important;color:var(--dim)!important}
+.pe-bar .ed-dots{display:inline-flex;gap:6px}.pe-bar .ed-dots i{width:10px;height:10px;border-radius:50%;background:#2b2f37}
+.pe-bar .ed-dots i:nth-child(1){background:#ff5f57}.pe-bar .ed-dots i:nth-child(2){background:#febc2e}.pe-bar .ed-dots i:nth-child(3){background:#28c840}
+.pe-body{padding:20px;display:grid;gap:8px;font-size:12.5px!important;line-height:1.5;text-transform:none!important;letter-spacing:0!important;color:#d6d4cc!important}
+.pe-body .k{color:#c792ea}
+.pe-out{margin-top:8px;padding-top:12px;border-top:1px dashed var(--line-2);color:var(--muted)}
+.pe-out .ok{color:var(--accent)}
+.infra-head{margin-top:72px}
+.infra{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.inf{border:1px solid var(--line);border-radius:20px;padding:24px;background:var(--bg-2);display:flex;flex-direction:column;gap:16px;transition:border-color .3s,transform .3s}
+.inf:hover{border-color:var(--ic);transform:translateY(-3px)}
+.inf-top{display:flex;align-items:center;gap:10px}
+.inf-top h3{font-size:18px;font-weight:500}
+.inf-dot{width:9px;height:9px;border-radius:50%;background:var(--ic);box-shadow:0 0 12px var(--ic)}
+.inf-tag{margin-left:auto;font-size:10px!important;color:var(--ic)!important;border:1px solid var(--line-2);border-radius:999px;padding:4px 10px}
+.inf-viz{height:142px;border:1px solid var(--line);border-radius:12px;background:rgba(0,0,0,.25);padding:12px 14px;overflow:hidden;position:relative}
+.redis-viz{display:flex;flex-direction:column;justify-content:flex-end;gap:5px;font-size:11px!important;text-transform:none!important;letter-spacing:0!important;color:#8b9099!important}
+.redis-viz div{white-space:nowrap;animation:trIn2 .35s ease}
+.redis-viz .hit{color:#7fdbca}.redis-viz .miss{color:#ff9f43}
+@keyframes trIn2{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.inf-ratio{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center}
+.inf-ratio .mono{font-size:10.5px!important;color:var(--muted)!important}
+.inf-ratio i{height:5px;border-radius:5px;background:var(--line-2);overflow:hidden}
+.inf-ratio b{display:block;height:100%;width:94%;background:linear-gradient(90deg,#ff6b6b,#7fdbca);transition:width .8s}
+.mq-viz{display:grid;grid-template-columns:auto 1fr auto 1fr auto;align-items:center;gap:8px}
+.mq-node{font-size:10px!important;text-transform:none!important;letter-spacing:0!important;color:var(--muted)!important;border:1px solid var(--line-2);border-radius:8px;padding:8px 6px;text-align:center}
+.mq-q{font-size:10px!important;text-transform:none!important;letter-spacing:0!important;color:#ff9f43!important;border:1px solid rgba(255,159,67,.5);border-radius:8px;padding:8px 8px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.mq-q span{width:26px;height:6px;border-radius:2px;background:rgba(255,159,67,.75);animation:qpulse 1.8s infinite}
+.mq-q span:nth-child(2){animation-delay:.3s}.mq-q span:nth-child(3){animation-delay:.6s}
+@keyframes qpulse{0%,100%{opacity:.35}50%{opacity:1}}
+.mq-track{position:relative;height:2px;background:repeating-linear-gradient(90deg,var(--line-2) 0 4px,transparent 4px 8px)}
+.mq-track i{position:absolute;top:-3px;left:0;width:8px;height:8px;border-radius:2px;background:#ff9f43;box-shadow:0 0 10px #ff9f43;animation:mqmove 2s linear infinite}
+.mq-track i:nth-child(2){animation-delay:.5s}.mq-track i:nth-child(3){animation-delay:1s}.mq-track i:nth-child(4){animation-delay:1.5s}
+.mq-track.t2 i{background:#7fdbca;box-shadow:0 0 10px #7fdbca;animation-duration:1.6s}
+@keyframes mqmove{0%{left:0;opacity:0}15%{opacity:1}85%{opacity:1}100%{left:calc(100% - 8px);opacity:0}}
+.dk-viz{display:grid;gap:6px;align-content:end;font-size:11px!important;text-transform:none!important;letter-spacing:0!important;color:#d6d4cc!important}
+.dk{display:flex;align-items:center;gap:8px;border:1px solid rgba(74,168,255,.3);border-radius:7px;padding:3px 9px;background:rgba(74,168,255,.05);opacity:0;transform:translateY(-14px)}
+.inf.in .dk,.dk-viz.go .dk{animation:dkIn .5s cubic-bezier(.2,.8,.2,1) forwards}
+.dk:nth-child(1){animation-delay:.1s!important}.dk:nth-child(2){animation-delay:.35s!important}.dk:nth-child(3){animation-delay:.6s!important}.dk:nth-child(4){animation-delay:.85s!important}
+@keyframes dkIn{to{opacity:1;transform:none}}
+.dk .st{width:7px;height:7px;border-radius:50%;background:#28c840;box-shadow:0 0 8px #28c840}
+.dk em{margin-left:auto;font-style:normal;color:#28c840;font-size:10px}
+@media (max-width:1000px){.ai-tools,.infra{grid-template-columns:1fr 1fr}.pe{grid-template-columns:1fr}.ai-intro{margin-left:0}}
+@media (max-width:640px){.ai-tools,.infra{grid-template-columns:1fr}.pe{padding:22px}.pe-steps li{grid-template-columns:32px 78px 1fr}.pe-steps small{font-size:10px}}
+
 /* REVEAL */
 .rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
 .rv.in{opacity:1;transform:none}
@@ -391,7 +463,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <li><a href="#work"><b>02</b>Featured</a></li>
       <li><a href="#experience"><b>03</b>Experience</a></li>
       <li><a href="#skills"><b>04</b>Skills</a></li>
-      <li><a href="#contact"><b>05</b>Contact</a></li>
+      <li><a href="#ai"><b>05</b>AI Workflow</a></li>
+      <li><a href="#contact"><b>06</b>Contact</a></li>
     </ul>
     <a href="#contact" class="nav-cta">Let's talk</a>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
@@ -430,8 +503,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <line x1="190" y1="78" x2="190" y2="354"/>
         <line x1="253" y1="78" x2="253" y2="354"/>
         </g>
-        <g class="ly" id="ly3" style="--c:#7fdbca;--d:150ms"><polygon class="side" points="50,354 190,410 190,422 50,366"/><polygon class="side s2" points="190,410 330,354 330,366 190,422"/><polygon class="top" points="190,298 330,354 190,410 50,354" fill="url(#lg3)"/><path class="grid" d="M225 312L85 368M155 312L295 368M260 326L120 382M120 326L260 382M295 340L155 396M85 340L225 396"/><path class="lead" d="M336 354H356"/><circle class="ld" cx="356" cy="354" r="2.5"/><text x="366" y="351" class="ln">04</text><text x="390" y="351" class="lt">Data</text><text x="366" y="368" class="ls">SQL Server · DynamoDB · Redis</text></g>
-        <g class="ly" id="ly2" style="--c:#c792ea;--d:270ms"><polygon class="side" points="50,262 190,318 190,330 50,274"/><polygon class="side s2" points="190,318 330,262 330,274 190,330"/><polygon class="top" points="190,206 330,262 190,318 50,262" fill="url(#lg2)"/><path class="grid" d="M225 220L85 276M155 220L295 276M260 234L120 290M120 234L260 290M295 248L155 304M85 248L225 304"/><path class="lead" d="M336 262H356"/><circle class="ld" cx="356" cy="262" r="2.5"/><text x="366" y="259" class="ln">03</text><text x="390" y="259" class="lt">Services</text><text x="366" y="276" class="ls">Microservices · AWS Lambda</text></g>
+        <g class="ly" id="ly3" style="--c:#7fdbca;--d:150ms"><polygon class="side" points="50,354 190,410 190,422 50,366"/><polygon class="side s2" points="190,410 330,354 330,366 190,422"/><polygon class="top" points="190,298 330,354 190,410 50,354" fill="url(#lg3)"/><path class="grid" d="M225 312L85 368M155 312L295 368M260 326L120 382M120 326L260 382M295 340L155 396M85 340L225 396"/><path class="lead" d="M336 354H356"/><circle class="ld" cx="356" cy="354" r="2.5"/><text x="366" y="351" class="ln">04</text><text x="390" y="351" class="lt">Data</text><text x="366" y="368" class="ls">SQL Server · Redis cache · DynamoDB</text></g>
+        <g class="ly" id="ly2" style="--c:#c792ea;--d:270ms"><polygon class="side" points="50,262 190,318 190,330 50,274"/><polygon class="side s2" points="190,318 330,262 330,274 190,330"/><polygon class="top" points="190,206 330,262 190,318 50,262" fill="url(#lg2)"/><path class="grid" d="M225 220L85 276M155 220L295 276M260 234L120 290M120 234L260 290M295 248L155 304M85 248L225 304"/><path class="lead" d="M336 262H356"/><circle class="ld" cx="356" cy="262" r="2.5"/><text x="366" y="259" class="ln">03</text><text x="390" y="259" class="lt">Services</text><text x="366" y="276" class="ls">Microservices · RabbitMQ · Docker</text></g>
         <g class="ly" id="ly1" style="--c:#82aaff;--d:390ms"><polygon class="side" points="50,170 190,226 190,238 50,182"/><polygon class="side s2" points="190,226 330,170 330,182 190,238"/><polygon class="top" points="190,114 330,170 190,226 50,170" fill="url(#lg1)"/><path class="grid" d="M225 128L85 184M155 128L295 184M260 142L120 198M120 142L260 198M295 156L155 212M85 156L225 212"/><path class="lead" d="M336 170H356"/><circle class="ld" cx="356" cy="170" r="2.5"/><text x="366" y="167" class="ln">02</text><text x="390" y="167" class="lt">API Layer</text><text x="366" y="184" class="ls">ASP.NET Core · JWT · RBAC</text></g>
         <g class="ly" id="ly0" style="--c:#d4ff3f;--d:510ms"><polygon class="side" points="50,78 190,134 190,146 50,90"/><polygon class="side s2" points="190,134 330,78 330,90 190,146"/><polygon class="top" points="190,22 330,78 190,134 50,78" fill="url(#lg0)"/><path class="grid" d="M225 36L85 92M155 36L295 92M260 50L120 106M120 50L260 106M295 64L155 120M85 64L225 120"/><path class="lead" d="M336 78H356"/><circle class="ld" cx="356" cy="78" r="2.5"/><text x="366" y="75" class="ln">01</text><text x="390" y="75" class="lt">Frontend</text><text x="366" y="92" class="ls">Angular · React · SignalR</text></g>
         <g id="pk"></g></svg>
@@ -772,10 +845,90 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
+<section class="sec" id="ai" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="idx mono rv">(05) — AI &amp; infrastructure</div>
+      <h2 class="rv d1">Built with AI <em>as a pair-programmer.</em></h2>
+    </div>
+
+    <p class="ai-intro rv">I use AI assistants every day to design, build, test and document production systems — with clear prompts going in and human review on everything that comes out. Here's what each tool does in my workflow.</p>
+
+    <div class="ai-tools">
+      <div class="ai-tool rv" style="--tc:#e8a27c"><div class="at-badge">C</div><div><h3>Claude</h3><p class="at-role mono">Architecture · deep refactors</p><p>System-design reviews, large refactors, documentation and test plans. My Urdu speech-to-text app Awaaz was built end-to-end with Claude.</p></div></div>
+      <div class="ai-tool rv d1" style="--tc:#82aaff"><div class="at-badge">GH</div><div><h3>GitHub Copilot</h3><p class="at-role mono">In-editor pair programmer</p><p>Boilerplate, DTOs and mappers, LINQ / EF Core queries and xUnit tests written inline as I code.</p></div></div>
+      <div class="ai-tool rv d2" style="--tc:#ecebe6"><div class="at-badge">Cu</div><div><h3>Cursor</h3><p class="at-role mono">Codebase-aware edits</p><p>Multi-file changes, migrations and “explain this module” questions across large .NET solutions.</p></div></div>
+      <div class="ai-tool rv" style="--tc:#8ab4f8"><div class="at-badge">G</div><div><h3>Gemini</h3><p class="at-role mono">Research · long context</p><p>Reading long specs, API docs and logs, and comparing approaches before a design decision.</p></div></div>
+      <div class="ai-tool rv d1" style="--tc:#7fdbca"><div class="at-badge">AI</div><div><h3>ChatGPT</h3><p class="at-role mono">Quick prototyping</p><p>SQL tuning ideas, scripts, regex and fast proof-of-concepts.</p></div></div>
+      <div class="ai-tool at-team rv d2"><div class="at-badge">↗</div><div><h3>Team adoption</h3><p class="at-role mono">Cyber Soft Vantage</p><p>Introduced Copilot, Claude and Cursor across my team for code generation, refactoring, unit tests and code review.</p></div></div>
+    </div>
+
+    <div class="pe rv">
+      <div class="pe-left">
+        <div class="mono accent pe-k">Prompt engineering workflow</div>
+        <h3 class="pe-h">From prompt to production — <em>reviewed, tested, shipped.</em></h3>
+        <ol class="pe-steps" id="peSteps">
+          <li><b>01</b><span>Context</span><small>repo, schema, constraints</small></li>
+          <li><b>02</b><span>Prompt</span><small>role, spec, examples, output format</small></li>
+          <li><b>03</b><span>Generate</span><small>code, tests, docs</small></li>
+          <li><b>04</b><span>Review</span><small>human code review</small></li>
+          <li><b>05</b><span>Test</span><small>unit + integration</small></li>
+          <li><b>06</b><span>Ship</span><small>CI/CD pipeline</small></li>
+        </ol>
+      </div>
+      <div class="pe-card">
+        <div class="pe-bar mono"><span class="ed-dots"><i></i><i></i><i></i></span>prompt.md</div>
+        <div class="pe-body mono">
+          <div><span class="k">role:</span> Senior .NET reviewer</div>
+          <div><span class="k">context:</span> LoanService.cs, ILoanRepository, SQL schema</div>
+          <div><span class="k">task:</span> add Redis cache-aside to GetLoanAsync</div>
+          <div><span class="k">constraints:</span> async · no API changes · invalidate on update</div>
+          <div><span class="k">output:</span> diff + xUnit tests</div>
+          <div class="pe-out"><span class="ok">✓</span> 3 files changed · 6 tests passing · reviewed</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="infra-head rv">
+      <div class="mono accent pe-k">Production infrastructure</div>
+      <h3 class="pe-h">Caching, messaging &amp; containers <em>I run in production.</em></h3>
+    </div>
+    <div class="infra">
+      <div class="inf rv" style="--ic:#ff6b6b">
+        <div class="inf-top"><span class="inf-dot"></span><h3>Redis</h3><span class="mono inf-tag">cache</span></div>
+        <div class="inf-viz redis-viz mono" id="redisViz"></div>
+        <div class="inf-ratio"><span class="mono">hit ratio</span><i><b id="redisBar"></b></i><span class="mono" id="redisPct">94%</span></div>
+        <div class="chips"><span>Cache-aside</span><span>Distributed cache</span><span>Sessions</span><span>Rate limiting</span><span>Pub/Sub</span></div>
+      </div>
+      <div class="inf rv d1" style="--ic:#ff9f43">
+        <div class="inf-top"><span class="inf-dot"></span><h3>RabbitMQ</h3><span class="mono inf-tag">messaging</span></div>
+        <div class="inf-viz mq-viz">
+          <div class="mq-node mono">producer</div>
+          <div class="mq-track"><i></i><i></i><i></i><i></i></div>
+          <div class="mq-q mono">queue<span></span><span></span><span></span></div>
+          <div class="mq-track t2"><i></i><i></i><i></i></div>
+          <div class="mq-node mono">consumers</div>
+        </div>
+        <div class="chips"><span>Exchanges &amp; queues</span><span>Retries</span><span>Dead-letter queues</span><span>Event-driven</span></div>
+      </div>
+      <div class="inf rv d2" style="--ic:#4aa8ff">
+        <div class="inf-top"><span class="inf-dot"></span><h3>Docker</h3><span class="mono inf-tag">containers</span></div>
+        <div class="inf-viz dk-viz mono">
+          <div class="dk"><span class="st"></span>loan-api<em>running</em></div>
+          <div class="dk"><span class="st"></span>notify-worker<em>running</em></div>
+          <div class="dk"><span class="st"></span>redis<em>running</em></div>
+          <div class="dk"><span class="st"></span>rabbitmq<em>running</em></div>
+        </div>
+        <div class="chips"><span>Multi-stage builds</span><span>docker-compose</span><span>AWS ECS / ECR</span><span>CI/CD</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="sec" id="education" style="padding-top:0;padding-bottom:40px">
   <div class="wrap">
     <div class="sec-head">
-      <div class="idx mono rv">(05) — Education</div>
+      <div class="idx mono rv">(06) — Education</div>
       <h2 class="rv d1">Computer Science, <em>twice.</em></h2>
     </div>
     <div class="edu">
@@ -985,6 +1138,31 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     var rpm=document.getElementById('rpm'), p95=document.getElementById('p95'), v=1284;
     setInterval(function(){if(document.hidden)return;v=Math.max(980,Math.min(1620,v+Math.round((Math.random()-.5)*90)));
       if(rpm)rpm.textContent=v.toLocaleString('en-US')+' req/min'; if(p95)p95.textContent='p95 '+(22+Math.floor(Math.random()*9))+' ms'},1400);
+  })();
+
+  // ===== AI & INFRA =====
+  (function(){
+    var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // prompt workflow stepper
+    var steps=[].slice.call(document.querySelectorAll('#peSteps li')), si=0;
+    function stepTo(n){steps.forEach(function(li,k){li.classList.toggle('on',k===n);li.classList.toggle('done',k<n)})}
+    if(steps.length){stepTo(0); if(!rm) setInterval(function(){if(document.hidden)return;si=(si+1)%(steps.length+1);stepTo(si===steps.length?-1:si)},1300)}
+    // redis log
+    var rv=document.getElementById('redisViz'), bar=document.getElementById('redisBar'), pct=document.getElementById('redisPct');
+    var keys=['loan:42','patient:118','user:7:session','rate:ip:10.0.4.2','schedule:2026-12','loan:91','tenant:cfg'], hits=94, tot=100;
+    function line(){
+      if(!rv) return;
+      var hit=Math.random()<.9, k=keys[Math.floor(Math.random()*keys.length)];
+      var d=document.createElement('div'); d.className=hit?'hit':'miss';
+      d.textContent=hit?('GET '+k+'  → HIT  '+(0.3+Math.random()*0.9).toFixed(1)+'ms'):('GET '+k+'  → MISS → SQL → SET  '+(8+Math.floor(Math.random()*9))+'ms');
+      rv.appendChild(d); while(rv.children.length>6) rv.removeChild(rv.firstChild);
+      tot++; if(hit) hits++; var p=Math.round(hits/tot*100); if(bar) bar.style.width=p+'%'; if(pct) pct.textContent=p+'%';
+    }
+    for(var i=0;i<5;i++) line();
+    if(!rm) setInterval(function(){if(!document.hidden) line()},1200);
+    // docker containers start when visible
+    var dk=document.querySelector('.dk-viz');
+    if(dk){ if(rm||!('IntersectionObserver' in window)){dk.classList.add('go')} else {new IntersectionObserver(function(en,o){if(en[0].isIntersecting){dk.classList.add('go');o.disconnect()}},{threshold:.4}).observe(dk)} }
   })();
 
   // copy buttons  // copy buttons
